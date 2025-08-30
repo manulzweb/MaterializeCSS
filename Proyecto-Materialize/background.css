@@ -1,0 +1,108 @@
+html, body {
+    scroll-behavior: smooth;
+    height: 100%;
+}
+body{
+    top: 4rem;
+    background-image: url(./images/home/slider.jpg);
+    background-attachment: fixed;
+}
+
+#dropdown1 {
+      top: 64px !important;
+}
+
+#dropdown2 {
+      width: 80% !important;
+}
+
+.collapsible-header {
+    padding: 0px 32px !important;
+}
+
+.collapsible-body {
+    padding: 0px 48px !important;
+}
+
+.flexbox {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+.slider > .indicators {
+    position: absolute;
+    z-index: 2;
+    bottom: 4rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    padding: 6px 6px;
+    background-color: #01202279;
+    border-radius: 30px;
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Bolitas */
+.slider .indicators .indicator-item {
+    display: inline-block;
+    position: relative;
+    margin: 0 12px;
+    cursor: pointer;
+    height: 12px;
+    width: 12px;
+    background-color: #00acc1; 
+    border-radius: 50%;
+    transition: background-color .3s;
+}
+
+/* Activo */
+.slider .indicators .indicator-item.active {
+    background-color: #00838f;
+    outline: solid 2px #00b8d4;
+}
+
+.caption {
+    position: absolute;
+    z-index: 2;
+}
+
+.collapsible-body {
+    padding: 0px 0px !important;
+}
+
+.sidenav .collapsible-body li a, .sidenav.fixed .collapsible-body li a {
+    padding: 0 64px !important;
+}
+
+  .carousel.carousel-slider {
+    height: 94vh !important;  /* alto de la pantalla */
+  }
+
+  .carousel .carousel-item {
+    width: 100% !important;   /* ancho completo */
+    height: 94vh !important; /* alto completo */
+  }
+
+  .carousel .carousel-item h2,
+  .carousel .carousel-item p {
+    text-align: center;
+}
+
+/* Panel con borde redondeado */
+.rounded-panel {
+  border-radius: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.85); /* semitransparente */
+}
+
+/* Asegurar que el contenido del carrusel quede centrado verticalmente */
+.carousel .carousel-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

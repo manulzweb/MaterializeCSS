@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inicio</title>
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link rel="stylesheet" href="../background.css">
+</head>
+
+<body>
+    <!-- Dropdown Estructura para Navbar -->
+    <ul id="dropdown1" class="dropdown-content cyan darken-1">
+        <li><a href="servicios.html" class="white-text">¿Que ofrecemos?</a></li>
+        <li class="divider"></li>
+        <li><a href="database.php" class="white-text">Lista de clientes</a></li>
+        <li class="divider"></li>
+        <li><a href="#!" class="white-text">test</a></li>
+    </ul>
+
+    <!-- Estructura del SideNav -->
+    <ul class="sidenav cyan darken-4" id="mobile-demo">
+        <li><a class="sidenav-close white-text" href="#!"><i class="material-icons left white-text">close</i></a></li>
+        <li class="active"><a class="white-text" href="index.html">Inicio</a></li>
+        <li><a class="white-text" href="aboutus.html">¿Quienes Somos?</a></li>
+        <li>
+        <!-- Submenú con collapsible -->
+            <ul class="collapsible">
+                <li>
+                    <a class="collapsible-header white-text">Servicios<i class="material-icons right white-text">arrow_drop_down</i></a>
+                    <div class="collapsible-body cyan darken-3">
+                        <ul>
+                            <li><a href="servicios.html">¿Que ofrecemos?</a></li>
+                            <li><a href="database.php">Clientes registrados</a></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </li>
+        <li><a href="Contactanos.html" class="white-text">Contactanos</a></li>
+        <li class="row">
+            <a class="col s4 flexbox" href="https://www.facebook.com/uniautonoma"><img src="../images/svg/facebook-logo-button.svg" width="30px" alt="Icono Facebook"/></a>
+            <a class="col s4 flexbox" href="https://www.instagram.com/uniautonoma"><img src="../images/svg/instagram-logo.svg" width="30px" alt="Icono instagram"/></a>
+            <a class="col s4 flexbox" href="https://x.com/uautonoma"><img src="../images/svg/twitter-logo-button.svg" width="30px" alt="Icono Twitter"/></a>
+        </li>
+    </ul>
+    
+    <!-- Estructura del NavBar -->
+    <div class="navbar-fixed">
+        <nav class="cyan darken-3">
+            <div class="nav-wrapper container">
+                <a href="index.html" class="brand-logo">Logo </a>
+                <a href="#" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+                <ul class="right hide-on-med-and-down">
+                    <li class="active"><a href="index.html">Inicio</a></li>
+                    <li><a href="aboutus.html">¿Quienes Somos?</a></li>
+                    <li><a class="dropdown-trigger" href="servicios.html" data-target="dropdown1">Servicios<i class="material-icons right">arrow_drop_down</i></a></li>
+                    <li><a href="Contactanos.html">Contactanos</a></li>
+                    <li><a href="https://www.facebook.com/uniautonoma"><img src="../images/svg/facebook-logo-button.svg" width="30px" style="vertical-align: middle"/></a></li>
+                    <li><a href="https://www.instagram.com/uniautonoma"><img src="../images/svg/instagram-logo.svg" width="30px" style="vertical-align: middle"/></a></li>
+                    <li><a href="https://x.com/uautonoma"><img src="../images/svg/twitter-logo-button.svg" width="30px" style="vertical-align: middle"/></a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+    <!-- Carrusel con estilo Materialize -->
+    <div class="carousel carousel-slider center">
+
+    <!-- Botón fijo -->
+    <div class="carousel-fixed-item center">
+        <a class="btn waves-effect white cyan-text text-darken-4 z-depth-3">
+        Sobre nosotros
+        </a>
+    </div>
+
+    <!-- Item 1 -->
+    <div class="carousel-item white-text" href="#one!" style="background: url('../images/somos/somos-larga.jpg') no-repeat center center; background-size: cover;">
+        <div class="card z-depth-4" style="border-radius:20px; max-width:650px; margin:auto; background: rgba(255,255,255,0.85);">
+        <div class="card-content center">
+            <h4 class="cyan-text text-darken-4">Bienvenido</h4>
+            <p class="black-text">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Natus quos, debitis suscipit maiores dicta perspiciatis. 
+            Fugit ducimus quod, aspernatur minima provident expedita.
+            </p>
+        </div>
+        </div>
+    </div>
+
+    <!-- Item 2 -->
+    <div class="carousel-item white-text" href="#two!" style="background: url('../images/somos/downloads/ARQUITECTURA-BANNER-1-1920x900.jpg') no-repeat center center; background-size: cover;">
+        <div class="card z-depth-4" style="border-radius:20px; max-width:650px; margin:auto; background: rgba(255,255,255,0.85);">
+        <div class="card-content center">
+            <h4 class="cyan-text text-darken-4">Conócenos</h4>
+            <p class="black-text">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Nobis id neque nihil placeat, recusandae accusamus error.
+            </p>
+        </div>
+        </div>
+    </div>
+
+    <!-- Item 3 -->
+    <div class="carousel-item white-text" href="#three!" style="background: url('../images/somos/downloads/03_1La-inversion-en-las-tecnologias-educativas-democratiza-el-conocimiento-y-dispara-las-oportunidades.jpg') no-repeat center center; background-size: cover;">
+        <div class="card z-depth-4" style="border-radius:20px; max-width:650px; margin:auto; background: rgba(255,255,255,0.85);">
+        <div class="card-content center">
+            <h4 class="cyan-text text-darken-4">Innovación</h4>
+            <p class="black-text">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+            Suscipit exercitationem dolore incidunt eligendi vitae modi.
+            </p>
+        </div>
+        </div>
+    </div>
+
+    <!-- Item 4 -->
+    <div class="carousel-item white-text" href="#four!" style="background: url('../images/somos/downloads/banner-de-concepto-internet-y-comunicación-desarrollo-software-aplicaciones-web-tecnologías-avanzadas-del-futuro-equipo-192669596.jpg') no-repeat center center; background-size: cover;">
+        <div class="card z-depth-4" style="border-radius:20px; max-width:650px; margin:auto; background: rgba(255,255,255,0.85);">
+        <div class="card-content center">
+            <h4 class="cyan-text text-darken-4">Compromiso</h4>
+            <p class="black-text">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Non qui delectus, reiciendis accusantium explicabo.
+            </p>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="../componentes.js"></script>
+</body>
+
+</html>
